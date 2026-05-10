@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MasterClass DOM -Citations</title>
+    <style>
+        body {
+            background-color: #112e24;
+            font-family: Arial, sans-serif;
+        }
+        .conteneur-citation {
+            max-width: 600px;
+            margin: 100px auto;
+            text-align: center;
+            padding: 40px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+        }
+        #texte-citation {
+            font-size: 24px;
+            font-style: italic;
+            color: #333;
+            margin-bottom: 20px;
+        }
+        #auteur-citation {
+            font-weight: bold;
+            color: #e63946;
+        }
+        .bouton-suivant {
+            margin-top: 30px;
+            padding: 12px 25px;
+            background: #e63946;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.2s;
+        }
+        .bouton-suivant:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="conteneur-citation">
+        <h1>Citations Dev</h1>
+        <p id="texte-citation">"Cliquez pour recevoir une dose de motivation."</p>
+        <p id="auteur-citation"></p>
+        <button id="bouton-declencheur" class="bouton-suivant">Nouvelle Citation</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
